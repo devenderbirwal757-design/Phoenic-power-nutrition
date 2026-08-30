@@ -30,7 +30,7 @@ export function Navbar() {
 
         <div className="flex items-center gap-2">
           <ThemeToggle />
-          <a className="button button-primary hidden sm:inline-flex" href={createWhatsAppUrl()} target="_blank" rel="noreferrer">
+          <a className="button button-primary hidden sm:inline-flex" href={createWhatsAppUrl()} target="_blank" rel="noreferrer" data-analytics-event="whatsapp_click" data-analytics-context="navbar">
             <MessageCircle className="size-4" aria-hidden="true" />
             WhatsApp Us
           </a>
@@ -56,7 +56,7 @@ export function Navbar() {
                 {item.label}
               </a>
             ))}
-            <a className="button button-primary mt-3" href={createWhatsAppUrl()} target="_blank" rel="noreferrer" onClick={closeMenu}>
+            <a className="button button-primary mt-3" href={createWhatsAppUrl()} target="_blank" rel="noreferrer" onClick={closeMenu} data-analytics-event="whatsapp_click" data-analytics-context="navbar-mobile">
               <MessageCircle className="size-4" aria-hidden="true" />
               WhatsApp Us
             </a>

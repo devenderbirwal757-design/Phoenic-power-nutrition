@@ -40,7 +40,7 @@ export function ProductCard({ product, context = "product-card" }: ProductCardPr
             <MessageCircle className="size-4" aria-hidden="true" />
             Enquire
           </a>
-          <a className="grid min-h-11 min-w-11 place-items-center rounded-xl border border-white/12 text-white transition hover:border-[color:var(--brand-accent)] hover:text-[color:var(--brand-accent)]" href={`tel:${business.phoneInternational}`} aria-label={`Call about ${product.name}`}>
+          <a className="grid min-h-11 min-w-11 place-items-center rounded-xl border border-white/12 text-white transition hover:border-[color:var(--brand-accent)] hover:text-[color:var(--brand-accent)]" href={`tel:${business.phoneInternational}`} aria-label={`Call about ${product.name}`} data-analytics-event="call_click" data-analytics-context={context}>
             <Phone className="size-4" aria-hidden="true" />
           </a>
         </div>

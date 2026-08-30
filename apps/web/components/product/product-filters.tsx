@@ -44,9 +44,9 @@ export function ProductFilters() {
           </div>
           <div className="flex flex-wrap items-center gap-2" aria-label="Product filters">
             <span className="mr-1 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.12em] text-[color:var(--brand-text-muted)]"><SlidersHorizontal className="size-3.5" aria-hidden="true" /> Filter</span>
-            <button type="button" className={`filter-chip ${categoryId === "all" ? "filter-chip-active" : ""}`} onClick={() => setCategoryId("all")} aria-pressed={categoryId === "all"}>All</button>
-            {categories.filter((category) => category.id !== "ppn-products").map((category) => <button key={category.id} type="button" className={`filter-chip ${categoryId === category.id ? "filter-chip-active" : ""}`} onClick={() => setCategoryId(category.id)} aria-pressed={categoryId === category.id}>{category.name}</button>)}
-            <button type="button" className={`filter-chip ${ppnOnly ? "filter-chip-active" : ""}`} onClick={() => setPpnOnly((active) => !active)} aria-pressed={ppnOnly}>PPN Products</button>
+            <button type="button" className={`filter-chip ${categoryId === "all" ? "filter-chip-active" : ""}`} onClick={() => setCategoryId("all")} aria-pressed={categoryId === "all"} data-analytics-event="category_filter_click" data-analytics-context="all">All</button>
+            {categories.filter((category) => category.id !== "ppn-products").map((category) => <button key={category.id} type="button" className={`filter-chip ${categoryId === category.id ? "filter-chip-active" : ""}`} onClick={() => setCategoryId(category.id)} aria-pressed={categoryId === category.id} data-analytics-event="category_filter_click" data-analytics-context={category.id}>{category.name}</button>)}
+            <button type="button" className={`filter-chip ${ppnOnly ? "filter-chip-active" : ""}`} onClick={() => setPpnOnly((active) => !active)} aria-pressed={ppnOnly} data-analytics-event="category_filter_click" data-analytics-context="ppn-only">PPN Products</button>
           </div>
         </div>
         {(categoryId !== "all" || ppnOnly || query) && <button type="button" className="mt-4 inline-flex items-center gap-1.5 text-xs font-bold text-[color:var(--brand-accent)] hover:underline" onClick={reset}><X className="size-3.5" aria-hidden="true" /> Clear filters</button>}

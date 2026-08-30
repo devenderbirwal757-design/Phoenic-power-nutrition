@@ -6,6 +6,8 @@ export type SocialLink = {
 
 export type Business = {
   name: string;
+  description: string;
+  siteUrl: string;
   address: string;
   phoneInternational: string;
   phoneDisplay: string;

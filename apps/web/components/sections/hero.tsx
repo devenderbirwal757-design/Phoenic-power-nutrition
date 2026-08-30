@@ -26,11 +26,11 @@ export function Hero() {
               Explore Products
               <ArrowDownRight className="size-4" aria-hidden="true" />
             </a>
-            <a className="button button-secondary" href={createWhatsAppUrl()} target="_blank" rel="noreferrer">
+            <a className="button button-secondary" href={createWhatsAppUrl()} target="_blank" rel="noreferrer" data-analytics-event="whatsapp_click" data-analytics-context="hero">
               <MessageCircle className="size-4" aria-hidden="true" />
               WhatsApp Us
             </a>
-            <a className="button button-text" href={`tel:${business.phoneInternational}`}>
+            <a className="button button-text" href={`tel:${business.phoneInternational}`} data-analytics-event="call_click" data-analytics-context="hero">
               <Phone className="size-4" aria-hidden="true" />
               Call Now
             </a>

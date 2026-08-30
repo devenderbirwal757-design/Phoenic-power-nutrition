@@ -729,7 +729,7 @@ This makes a future migration from local files to an API/database straightforwar
 | Components | Custom lightweight components; optionally shadcn/ui selectively | Avoid unnecessary dependency weight |
 | Icons | Lucide React | Accessible, consistent, lightweight icon system |
 | Images | Next.js Image | Responsive optimization and layout stability |
-| Deployment | Vercel | Natural Next.js deployment and preview environments |
+| Deployment | Render (static site) | Simple static hosting + GitHub auto-deploy; see `render.yaml` |
 | MVP data | Typed local TypeScript/JSON data modules | No database complexity before required |
 | Analytics | Vercel Web Analytics or Plausible/GA later | Low operational overhead |
 
@@ -1111,7 +1111,7 @@ Given a production build is tested, then images are optimized, below-the-fold as
 
 1. Create a source-control repository.
 2. Use preview deployments for each implementation phase.
-3. Deploy production through Vercel.
+3. Deploy production through Render (static site) — see `render.yaml`.
 4. Connect the final verified domain.
 5. Configure canonical URL after domain confirmation.
 6. Verify HTTPS.

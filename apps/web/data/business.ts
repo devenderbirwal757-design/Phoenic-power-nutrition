@@ -4,8 +4,8 @@ export const business: Business = {
   name: "Phoenix Power Nutrition",
   description:
     "Protein, supplements, vitamins and fitness nutrition in Samalkha, Panipat. Contact us on WhatsApp or call for current price and availability.",
-  // Replace with the confirmed production domain before launch.
-  siteUrl: "https://example.com",
+  // Production deployment URL.
+  siteUrl: "https://phoenic-power-nutrition.onrender.com",
   address: "Bhapra Road, Samalkha, Panipat, Haryana, India",
   phoneInternational: "+917027102329",
   phoneDisplay: "7027102329",

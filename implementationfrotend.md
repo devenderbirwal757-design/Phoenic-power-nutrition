@@ -26,7 +26,7 @@ The MVP is not an e-commerce website. Do not implement a cart, checkout, payment
 | Styling | Tailwind CSS |
 | Icons | Lucide React |
 | Images | Next.js Image with optimized local/client-approved media |
-| Deployment | Vercel |
+| Deployment | Render (static site) — see `render.yaml` |
 | MVP content | Centralized typed local data modules |
 | Analytics | Event-ready abstraction; no provider until approved |
 | Future data source | Read-only backend API after Phase 2 backend rollout |
@@ -477,7 +477,7 @@ Do not build the admin interface, database client, or backend API into the Phase
 11. Add SEO metadata, sitemap, robots, and verified LocalBusiness schema.
 12. Add approved analytics abstraction/events if required.
 13. Complete responsive, accessibility, performance, cross-browser, and real-device testing.
-14. Deploy preview to Vercel, complete content/client verification, then deploy production.
+14. Deploy preview to Render, complete content/client verification, then deploy production.
 
 After every phase:
 
@@ -606,4 +606,4 @@ The frontend MVP is complete only when:
 - [ ] SEO metadata, sitemap, robots, canonical setup, and verified LocalBusiness schema are complete.
 - [ ] Linting, type checks, tests, and production build pass without errors.
 - [ ] The client has approved all live content, photos, policies, social links, map destination, and store details.
-- [ ] Vercel production deployment and post-launch checks are complete.
+- [ ] Render production deployment and post-launch checks are complete.

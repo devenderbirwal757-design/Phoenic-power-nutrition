@@ -1,0 +1,17 @@
+{
+  "name": "phoenix-power-nutrition",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "build:web": "npm run build --workspace=@phoenix-power-nutrition/web",
+    "lint:web": "npm run lint --workspace=@phoenix-power-nutrition/web",
+    "typecheck:web": "npm run typecheck --workspace=@phoenix-power-nutrition/web"
+  },
+  "engines": {
+    "node": ">=22.0.0",
+    "npm": ">=10.0.0"
+  }
+}

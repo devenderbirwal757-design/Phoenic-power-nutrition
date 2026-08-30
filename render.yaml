@@ -1,0 +1,14 @@
+# Render Blueprint for Phoenix Power Nutrition — Static Site
+# Deploy via Render "New > Blueprint" (or "New > Static Site") using this repo.
+# Build runs from the repo root so npm workspaces install correctly.
+
+services:
+  - type: web
+    name: phoenix-power-nutrition
+    runtime: static
+    buildCommand: npm ci && npm run build:web
+    staticPublishPath: apps/web/out
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: 22

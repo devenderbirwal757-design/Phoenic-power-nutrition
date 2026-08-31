@@ -40,17 +40,15 @@ export function Hero() {
           </p>
         </div>
 
-        <div className="relative mx-auto w-full max-w-md lg:max-w-none" aria-label="Phoenix Power Nutrition product showcase placeholder">
+        <div className="relative mx-auto w-full max-w-md lg:max-w-none" aria-label="Phoenix Power Nutrition storefront">
           <div className="absolute -inset-6 rounded-[2.5rem] bg-[radial-gradient(circle_at_50%_45%,rgba(199,242,58,0.14),transparent_65%)] blur-2xl" aria-hidden="true" />
           <div className="relative overflow-hidden rounded-[2rem] border border-white/10 bg-[linear-gradient(145deg,var(--brand-surface)_0%,var(--brand-surface-muted)_70%)] p-5 shadow-2xl shadow-black/35 sm:p-8">
             <div className="absolute inset-0 bg-[linear-gradient(120deg,transparent_0%,rgba(255,255,255,0.04)_45%,transparent_70%)]" aria-hidden="true" />
-            <div className="relative flex aspect-[4/5] items-end justify-between overflow-hidden rounded-[1.25rem] border border-white/10 bg-[linear-gradient(145deg,var(--brand-surface-muted)_0%,var(--brand-surface)_58%)] p-6 sm:p-8">
-              <span className="absolute left-1/2 top-10 h-44 w-44 -translate-x-1/2 rounded-full border border-[color:var(--brand-accent)]/20 bg-[color:var(--brand-accent)]/10 blur-sm" aria-hidden="true" />
-              <span className="relative z-10 font-display text-4xl font-bold uppercase leading-none tracking-tight text-white sm:text-5xl">PPN</span>
-              <span className="relative z-10 max-w-[8rem] text-right text-xs font-bold uppercase leading-5 tracking-[0.16em] text-[color:var(--brand-accent)]">Your routine starts here</span>
-              <span className="absolute bottom-0 right-0 h-48 w-48 rounded-tl-full border-l border-t border-white/10" aria-hidden="true" />
+            <div className="relative aspect-[4/5] overflow-hidden rounded-[1.25rem] border border-white/10 bg-[linear-gradient(145deg,var(--brand-surface-muted)_0%,var(--brand-surface)_58%)]">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img className="size-full object-cover" src="/images/shop/front.jpeg" alt="Phoenix Power Nutrition storefront" loading="eager" />
             </div>
-            <p className="relative mt-5 text-xs font-semibold uppercase tracking-[0.15em] text-[color:var(--brand-text-muted)]">Product imagery will be updated with approved PPN pack shots.</p>
+            <p className="relative mt-5 text-xs font-semibold uppercase tracking-[0.15em] text-[color:var(--brand-text-muted)]">Warmly welcome you to Phoenix Power Nutrition, Samalkha.</p>
           </div>
         </div>
       </div>

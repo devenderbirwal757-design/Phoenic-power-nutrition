@@ -16,9 +16,9 @@ export function ProductCard({ product, context = "product-card" }: ProductCardPr
     <article className="group flex h-full flex-col rounded-2xl border border-white/10 bg-[color:var(--brand-surface)] p-3 transition duration-200 hover:-translate-y-1 hover:border-[color:var(--brand-accent)]/40 hover:shadow-xl hover:shadow-black/20">
       {image ? (
         // Approved product images can replace this placeholder through the data module.
-        <div className="aspect-[4/3] overflow-hidden rounded-xl bg-white/5">
+        <div className="aspect-[3/4] overflow-hidden rounded-xl bg-white/5">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img className="size-full object-cover" src={image.src} alt={image.alt} loading="lazy" />
+          <img className="size-full object-contain object-center p-2" src={image.src} alt={image.alt} loading="lazy" />
         </div>
       ) : (
         <ProductPlaceholder name={product.name} />

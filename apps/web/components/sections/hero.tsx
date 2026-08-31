@@ -2,6 +2,12 @@ import { ArrowDownRight, MapPin, MessageCircle, Phone } from "lucide-react";
 
 import { business } from "@/data/business";
 import { createWhatsAppUrl } from "@/lib/whatsapp";
+import { HeroCarousel } from "@/components/sections/hero-carousel";
+
+const heroSlides = [
+  { src: "/images/hero/hero-2.jpeg", alt: "Phoenix Power Nutrition supplement showcase" },
+  { src: "/images/hero/hero-1.jpeg", alt: "Phoenix Power Nutrition storefront" },
+];
 
 export function Hero() {
   return (
@@ -44,9 +50,8 @@ export function Hero() {
           <div className="absolute -inset-6 rounded-[2.5rem] bg-[radial-gradient(circle_at_50%_45%,rgba(199,242,58,0.14),transparent_65%)] blur-2xl" aria-hidden="true" />
           <div className="relative overflow-hidden rounded-[2rem] border border-white/10 bg-[linear-gradient(145deg,var(--brand-surface)_0%,var(--brand-surface-muted)_70%)] p-5 shadow-2xl shadow-black/35 sm:p-8">
             <div className="absolute inset-0 bg-[linear-gradient(120deg,transparent_0%,rgba(255,255,255,0.04)_45%,transparent_70%)]" aria-hidden="true" />
-            <div className="relative aspect-[4/5] overflow-hidden rounded-[1.25rem] border border-white/10 bg-[linear-gradient(145deg,var(--brand-surface-muted)_0%,var(--brand-surface)_58%)]">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img className="size-full object-cover" src="/images/shop/front.jpeg" alt="Phoenix Power Nutrition storefront" loading="eager" />
+            <div className="relative aspect-[4/5] overflow-hidden rounded-[1.25rem] border border-white/10">
+              <HeroCarousel slides={heroSlides} interval={2000} />
             </div>
             <p className="relative mt-5 text-xs font-semibold uppercase tracking-[0.15em] text-[color:var(--brand-text-muted)]">Warmly welcome you to Phoenix Power Nutrition, Samalkha.</p>
           </div>
